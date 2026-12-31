@@ -3,17 +3,247 @@
 <title>Panalign Support</title><meta name="description" content="Panalign hangs what you copy and capture on a line under the menu bar, and keeps it on your Mac."><link rel="icon" href="../logo.png"><link rel="stylesheet" href="../style.css"></head>
 <body><header><div><a href="../"><img src="../logo.png" alt="Panalign"></a><a href="../privacy/">Privacy</a><a href="../support/" aria-current=page>Support</a><a href="../tr/support/" hreflang="tr">Türkçe</a></div></header>
 <main>
-<h1>Panalign Support</h1>
-<p>Panalign lives in the menu bar: click its icon for every command, or open Settings from there.</p>
-<h2>Pasting or placing a window does nothing</h2>
-<p>Open System Settings › Privacy &amp; Security, find System &amp; App Protection Override (Accessibility on earlier macOS), turn Panalign on, then quit and reopen it.</p>
-<h2>The wheel does not open</h2>
-<p>Turn it on in the menu under Automations, then press Shift while you drag.</p>
-<h2>A capture does not start</h2>
-<p>Allow Panalign under Screen &amp; System Audio Recording, then reopen it.</p>
-<h2>I bought it on another Mac</h2>
-<p>Open Panalign and choose Restore Purchase, signed in with the same Apple Account.</p>
-<h2>Refunds</h2>
-<p>Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
-<p>Anything else: <a href="mailto:ayakbal@me.com">ayakbal@me.com</a></p>
+<div class="intro"><h1>Panalign Support</h1>
+<p>This page explains how to open, use, change and turn off everything in Panalign. Pick one from the Topics list, or press <kbd>⌘F</kbd> to search the page.</p>
+<p>Key symbols: <kbd>⌘</kbd> Command, <kbd>⌥</kbd> Option, <kbd>⌃</kbd> Control, <kbd>⇧</kbd> Shift, <kbd>↩</kbd> Return, <kbd>⌫</kbd> Delete, <kbd>⇥</kbd> Tab.</p>
+</div><nav class="toc" aria-label="Topics"><h2>Topics</h2><ul><li><a href="#start">Your first five minutes</a></li><li><a href="#open-quit">Opening, quitting and removing</a></li><li><a href="#permissions">Permissions</a></li><li><a href="#shortcuts">Shortcuts</a></li><li><a href="#line">The clothesline</a></li><li><a href="#markup">Preview and markup</a></li><li><a href="#library">Library</a></li><li><a href="#capture">Capture</a></li><li><a href="#shelf">Drop Shelf</a></li><li><a href="#windows">Placing windows</a></li><li><a href="#files">The file wheel and Finder</a></li><li><a href="#pip">Picture in Picture</a></li><li><a href="#reminders">Reminders</a></li><li><a href="#dictation">Dictation</a></li><li><a href="#translate">Text selection and translation</a></li><li><a href="#sound">Volume Mixer and keyboard sounds</a></li><li><a href="#automations">Automations</a></li><li><a href="#more">More Actions</a></li><li><a href="#settings">Settings, language and backup</a></li><li><a href="#purchase">Trial, purchase and refunds</a></li><li><a href="#trouble">Troubleshooting</a></li><li><a href="#contact">Write to us</a></li></ul></nav><div class="text"><h2 id="start">Your first five minutes</h2>
+<ol><li>Open Panalign. Press <strong>Start 10-Day Trial</strong> or the buy button.</li><li>Press <strong>Get started</strong> on the welcome screen. Panalign's icon appears in the menu bar at the top of the screen. It has no icon in the Dock.</li><li>Copy some text or a picture anywhere (<kbd>⌘C</kbd>). A clothesline comes down under the menu bar, and what you copied hangs on it.</li><li>Click the card to copy it again, or drag it into any app.</li><li>Every command is in the menu that opens when you click the Panalign icon in the menu bar.</li></ol>
+<h2 id="open-quit">Opening, quitting and removing</h2>
+<h3>Open Panalign</h3>
+<p>Open it from the Applications folder or Spotlight (<kbd>⌘ Space</kbd>). If it is already running, its Settings window opens. Use this when the menu bar is too full to show the icon.</p>
+<h3>Open it when the Mac starts</h3>
+<p>Settings › Sounds and startup › <strong>Open at login</strong>. Turn it off in the same place.</p>
+<h3>Quit Panalign</h3>
+<p>Choose <strong>Quit</strong> at the bottom of the menu. <strong>Quit</strong> and <strong>Restart</strong> are also at the top right of the Settings window. Quitting does not delete the cards on your line.</p>
+<h3>Remove Panalign from your Mac</h3>
+<ol><li>Choose <strong>Quit</strong> from the menu.</li><li>Open the Applications folder in Finder and drag Panalign to the Trash.</li><li>To delete its data too, press <kbd>⇧⌘G</kbd> in Finder, type <code>~/Library/Containers</code> and move Panalign's folder (it may be named <code>com.panalign.store</code>) to the Trash. <strong>This deletes everything in your library.</strong> Export what you want to keep first.</li></ol>
+<p>Deleting the app does not cancel your purchase. After installing it again, <strong>Restore Purchase</strong> brings it back.</p>
+<h2 id="permissions">Permissions</h2>
+<p>Panalign does most things without any permission. A feature that needs one asks at that moment. See them all under Settings › Permissions › Check Permissions › <strong>Check…</strong>, and turn one on with <strong>Allow…</strong>.</p>
+<div class="wide"><table><thead><tr><th>Permission</th><th>What needs it</th></tr></thead><tbody><tr><td>Paste and text selection</td><td>Pasting a card directly, placing windows, the bar for selected text, ⌘X and ⌘V in Finder, automations that press keys</td></tr><tr><td>Screenshots and screen recording</td><td>Capturing, recording, the small pictures in the window switcher, the Volume Mixer</td></tr><tr><td>Screenshot folder</td><td>Hanging the screenshots macOS itself takes</td></tr><tr><td>Photos copied on your iPhone</td><td>Hanging a photo you copied on your iPhone</td></tr><tr><td>Microphone</td><td>Dictation</td></tr><tr><td>Reminders</td><td>Adding reminders to Apple's app too</td></tr></tbody></table></div>
+<h3>Give a permission</h3>
+<ol><li>Press Settings › Permissions › <strong>Check…</strong> › <strong>Allow…</strong>. The right page of System Settings opens.</li><li>Find Panalign in the list and turn it on.</li><li>Quit Panalign and open it again. Some permissions only take effect then.</li></ol>
+<p>The system's name for "Paste and text selection" depends on macOS: <strong>System &amp; App Protection Override</strong> on macOS 27.3 and later, <strong>Device Control and Data Access</strong> on macOS 27.0 to 27.2, <strong>Accessibility</strong> on earlier versions. If you pick only certain apps on macOS 27.3, Panalign pastes and places windows only in those.</p>
+<h3>Take a permission back</h3>
+<p>Turn Panalign off in the same list under System Settings › Privacy &amp; Security. Only the features that use it stop.</p>
+<h2 id="shortcuts">Shortcuts</h2>
+<h3>Set a shortcut</h3>
+<ol><li>Click the Panalign icon in the menu bar.</li><li>Point at the command and <strong>right-click</strong> it (clicking with <kbd>⌥</kbd> held also works). The command does not run; the "Set shortcut" window opens.</li><li>Press the keys. They must include <kbd>⌘</kbd>, <kbd>⌥</kbd> or <kbd>⌃</kbd>. F1 to F12 also work alone: hold fn as you press them.</li><li>Press <strong>Save shortcut</strong>.</li></ol>
+<p>This works for commands in the menu, in Window Layouts, More Actions and Automations. In Settings, right-click a shortcut row and choose <strong>Set shortcut…</strong>.</p>
+<h3>Change a shortcut</h3>
+<p>Open the same window again, press the new keys, then <strong>Save shortcut</strong>. The old one stops working.</p>
+<h3>Remove a shortcut</h3>
+<p>Open the same window, press <kbd>⌫</kbd>, then <strong>Save shortcut</strong>. <kbd>Esc</kbd> closes it without changing anything.</p>
+<h3>Change the keys that work on cards</h3>
+<p>Right-click a card, point at the row whose key you want to change and right-click that too. "Take down", for example, uses <kbd>S</kbd>; you can give it any other key.</p>
+<h3>Shortcuts that are ready from the start</h3>
+<div class="wide"><table><thead><tr><th>Keys</th><th>What they do</th></tr></thead><tbody><tr><td><kbd>⌃⌥T</kbd></td><td>Shows or hides the clothesline</td></tr><tr><td><kbd>⌃⌥L</kbd></td><td>Opens the library</td></tr><tr><td><kbd>⌃⌥A</kbd></td><td>Captures an area</td></tr><tr><td><kbd>⌃⌥F</kbd></td><td>Captures the full screen</td></tr><tr><td><kbd>⌃⌥O</kbd></td><td>Reads text on the screen (OCR)</td></tr><tr><td><kbd>⌃⌥H</kbd></td><td>Opens the capture history</td></tr><tr><td><kbd>⌥⇥</kbd></td><td>Switches windows</td></tr><tr><td><kbd>⌃⌥1</kbd></td><td>Hangs the picture selected in Finder</td></tr><tr><td><kbd>⌃⌥2</kbd></td><td>Hangs the contents of the selected text file</td></tr><tr><td><kbd>⌃⌥3</kbd></td><td>Hangs the path of the selected file</td></tr><tr><td><kbd>⌃⌥4</kbd></td><td>Hangs the name of the selected file</td></tr><tr><td><kbd>⌃⌥5</kbd></td><td>Hangs a picture of the front window</td></tr><tr><td><kbd>⌃⌥6</kbd></td><td>Translates the selected text</td></tr></tbody></table></div>
+<p>The last six are under Settings › <strong>Ready shortcuts</strong>; right-click a row there to change it. Other commands start without a shortcut, so you can give one to those you use.</p>
+<h3>If it says "Shortcut unavailable"</h3>
+<p>Another app or macOS already uses those keys. Your previous shortcut is kept; try another combination. Keys every app uses, such as <kbd>⌘C</kbd>, <kbd>⌘V</kbd> and <kbd>⌘Z</kbd>, cannot be assigned.</p>
+<h3>Find a command by name</h3>
+<ul><li>With the line, library or a preview open, press <kbd>⌘K</kbd>. The <strong>Actions</strong> list opens. Type the command's name and press <kbd>↩</kbd>.</li><li>More Actions and Automations also have a search field at the top.</li></ul>
+<h2 id="line">The clothesline</h2>
+<p>Text, pictures and links you copy, and the screenshots and recordings you take, hang on the line. The newest is on the left.</p>
+<h3>Open and close the line</h3>
+<ul><li><strong>With the pointer:</strong> rest it in the menu bar for a moment and the line comes down. Move away from the line and it goes back up.</li><li><strong>With the shortcut:</strong> <kbd>⌃⌥T</kbd>. Press it again to close; <kbd>Esc</kbd> closes it too.</li><li><strong>From the menu:</strong> Show clothesline / Hide clothesline.</li><li><strong>Hide the line completely:</strong> turn off Settings › Clothesline › <strong>Clothesline visible</strong>. The line then only comes down with its shortcut.</li><li><strong>Do not come down for new things:</strong> turn off <strong>When something new hangs</strong> in the same place.</li></ul>
+<h3>What a click does</h3>
+<div class="wide"><table><thead><tr><th>Gesture</th><th>Picture or recording</th><th>Text</th><th>Link</th></tr></thead><tbody><tr><td>Click</td><td>Copies it</td><td>Copies it</td><td>Opens it in the browser</td></tr><tr><td>Double-click</td><td>Opens the file</td><td>Opens a preview</td><td>–</td></tr><tr><td>Press and hold</td><td>Starts markup, or trimming for a recording</td><td>Opens a preview</td><td>Opens it in the browser</td></tr><tr><td>Force click on the trackpad</td><td>Quick Look</td><td>–</td><td>–</td></tr><tr><td>Top left corner</td><td>Takes it down</td><td>Takes it down</td><td>Takes it down</td></tr><tr><td>Top right corner</td><td>Pins it</td><td>Pins it</td><td>Pins it</td></tr><tr><td>Right-click</td><td>All options</td><td>All options</td><td>All options</td></tr></tbody></table></div>
+<h3>Drag a card</h3>
+<ul><li><strong>Into another app:</strong> drag the card to where you are writing, a chat, an email or a folder.</li><li><strong>To another place on the line:</strong> drag it along the line. A gap opens; drop it there.</li><li><strong>Several cards:</strong> select them one by one with <kbd>⌘</kbd>, or a range with <kbd>⇧</kbd>, then drag one of them. All of them come along.</li><li><strong>With the wheel:</strong> press <kbd>⇧</kbd> while dragging and the tool wheel opens.</li><li><strong>To delete it:</strong> drop the card on the Trash in the Dock.</li></ul>
+<h3>Paste a card</h3>
+<p>Click the card, then press <kbd>⌘V</kbd> where you are writing. Quicker: select the card with the arrow keys and press <kbd>⌘↩</kbd>. It is pasted straight into the app you were using before you opened the line (this needs the paste permission).</p>
+<h3>Hang a file, some text or a window</h3>
+<p>Press <kbd>⌃</kbd> while dragging, then let go. If it can hang in more than one way, choose in the notice at the top: Hang the picture, Hang the contents, Hang the path, Hang the name. Turn this off under Settings › Clothesline › <strong>Hang with ⌃ Control while dragging</strong>.</p>
+<h3>Take a card down and bring it back</h3>
+<ul><li><strong>One card:</strong> click its top left corner, or select it and press <kbd>S</kbd> or <kbd>⌫</kbd>.</li><li><strong>Everything on one side:</strong> right-click a picture card › Take down everything to the left (or right).</li><li><strong>All of them:</strong> Clear clothesline in the menu, or <kbd>⌥⌘⌫</kbd> while the line is open. Pinned cards stay.</li><li><strong>Undo:</strong> <kbd>⌘Z</kbd> while the line is open.</li></ul>
+<p>A card you take down is not gone at once. If you had kept it in the Library, it stays there. If not, it goes to Library › Trash, where you can restore it.</p>
+<h3>Pin a card</h3>
+<p>Click its top right corner or press <kbd>P</kbd>. A pinned card is not deleted, taken down or expired. Do the same again to unpin it. <kbd>⌥P</kbd> pins it with a name, <kbd>⇧P</kbd> pins it to a folder.</p>
+<h3>Search and filter the line</h3>
+<ul><li><kbd>⇧S</kbd> searches the open shelves. Text inside pictures is searched too.</li><li><kbd>⇥</kbd> switches between texts, links and images. The buttons above the line also show one kind only; <strong>All</strong> brings everything back.</li><li><kbd>F</kbd> shows pinned items only. Press it again to see everything.</li></ul>
+<h3>Keys that work while the line is open</h3>
+<div class="wide"><table><thead><tr><th>Keys</th><th>What they do</th></tr></thead><tbody><tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Move between cards</td></tr><tr><td><kbd>⌘←</kbd> <kbd>⌘→</kbd></td><td>Go to the first or last card</td></tr><tr><td><kbd>⌥←</kbd> <kbd>⌥→</kbd></td><td>Move one page</td></tr><tr><td><kbd>1</kbd>–<kbd>9</kbd></td><td>Select the card in that place</td></tr><tr><td><kbd>⇧←</kbd> <kbd>⇧→</kbd></td><td>Extend the selection</td></tr><tr><td><kbd>⌘A</kbd></td><td>Select all</td></tr><tr><td><kbd>Space</kbd></td><td>Preview</td></tr><tr><td><kbd>↩</kbd> or <kbd>⌘C</kbd></td><td>Copy</td></tr><tr><td><kbd>⌘↩</kbd></td><td>Paste into the previous app</td></tr><tr><td><kbd>M</kbd></td><td>Mark up the picture</td></tr><tr><td><kbd>⇧⌘C</kbd></td><td>Copy the text in the picture</td></tr><tr><td><kbd>P</kbd></td><td>Pin</td></tr><tr><td><kbd>S</kbd> or <kbd>⌫</kbd></td><td>Take down</td></tr><tr><td><kbd>⌘Z</kbd></td><td>Undo taking down</td></tr><tr><td><kbd>⇧⌘T</kbd></td><td>Add a tag</td></tr><tr><td><kbd>⇧⌘E</kbd></td><td>Export copies</td></tr><tr><td><kbd>L</kbd></td><td>Open the library</td></tr><tr><td><kbd>Esc</kbd></td><td>Close</td></tr></tbody></table></div>
+<h3>Stop hanging what I copy</h3>
+<p>Turn off Settings › Clothesline › <strong>Keep what I copy</strong>. New copies are neither hung nor saved. Screenshots and things you hang yourself still arrive.</p>
+<p>Text that is only a card number or an IBAN is never hung. Copies that password apps mark as hidden are skipped too.</p>
+<h3>Change how it looks</h3>
+<ul><li><strong>Card size and colors:</strong> Settings › Appearance.</li><li><strong>Flying cards:</strong> Settings › Clothesline › Cards fly in and fall off.</li><li><strong>Titles and pictures for links:</strong> Settings › Clothesline › Fetch link titles and thumbnails. When it is on, Panalign opens the link's page once to read its title.</li></ul>
+<h2 id="markup">Preview and markup</h2>
+<h3>Open and close a preview</h3>
+<p>Select a card and press <kbd>Space</kbd>. The arrow keys go to the next card. <kbd>Space</kbd> or <kbd>Esc</kbd> closes it.</p>
+<h3>Edit text</h3>
+<p>In a text preview, click the text or press <kbd>E</kbd> and change it. Changes are saved automatically. <kbd>⌘↩</kbd> or <kbd>Esc</kbd> finishes editing.</p>
+<h3>Draw on a picture</h3>
+<ol><li>Select a picture card and press <kbd>M</kbd>, press and hold it, or right-click › Markup.</li><li>Choose a tool in the bar at the bottom.</li><li>Drag on the picture.</li><li>Press <strong>Done</strong> (<kbd>⌘↩</kbd>). The change is saved to the card.</li></ol>
+<div class="wide"><table><thead><tr><th>Key</th><th>Tool</th></tr></thead><tbody><tr><td><kbd>V</kbd></td><td>Select annotation (to move, resize or delete it)</td></tr><tr><td><kbd>B</kbd></td><td>Pen</td></tr><tr><td><kbd>H</kbd></td><td>Marker</td></tr><tr><td><kbd>R</kbd></td><td>Rectangle</td></tr><tr><td><kbd>O</kbd></td><td>Ellipse</td></tr><tr><td><kbd>A</kbd></td><td>Arrow</td></tr><tr><td><kbd>D</kbd></td><td>Line</td></tr><tr><td><kbd>T</kbd></td><td>Text annotation</td></tr><tr><td><kbd>C</kbd></td><td>Crop image</td></tr></tbody></table></div>
+<ul><li><strong>Change color, width, fill or text size:</strong> the color box and the Annotation style button in the bar.</li><li><strong>Delete one mark:</strong> select it with <kbd>V</kbd> and press <kbd>⌫</kbd>. For all of them, More annotation actions › Clear annotations.</li><li><strong>Undo and redo:</strong> <kbd>⌘Z</kbd> and <kbd>⇧⌘Z</kbd>.</li><li><strong>Crop:</strong> press <kbd>C</kbd>, drag the area, apply with <kbd>↩</kbd>. <kbd>Esc</kbd> cancels.</li></ul>
+<h3>Trim a video</h3>
+<p>Press and hold a recording card. In the window that opens, drag the yellow ends and apply the trim. Close the window to leave it as it was.</p>
+<h3>Copy the text in a picture</h3>
+<p>Select the card and press <kbd>⇧⌘C</kbd>. The text goes to the clipboard.</p>
+<h2 id="library">Library</h2>
+<p>The library is the archive of everything that passes over the line.</p>
+<h3>Open and close</h3>
+<p><kbd>⌃⌥L</kbd>, Open library in the menu, or <kbd>L</kbd> while the line is open. Close it with the red button or <kbd>Esc</kbd>.</p>
+<h3>Sections</h3>
+<ul><li><strong>Recent copies:</strong> everything, until its time runs out.</li><li><strong>My library:</strong> what you kept.</li><li><strong>Favorites, Folders, Tags:</strong> your own order. Items here stay for good.</li><li><strong>Trash:</strong> what you deleted.</li></ul>
+<h3>Change how long things are kept</h3>
+<p>Click the gear at the bottom of the sidebar and choose 1, 3, 7, 15 or 30 days. It starts at 30. Pinned items and those in a folder or with a tag are not affected.</p>
+<h3>Search, sort and view</h3>
+<ul><li>Search with <kbd>⌘F</kbd>. Text inside notes and pictures is found too.</li><li><kbd>⌘0</kbd> all, <kbd>⌘1</kbd> images, <kbd>⌘2</kbd> texts, <kbd>⌘3</kbd> links.</li><li>Choose <strong>Grid</strong> or <strong>List</strong>, and the order, in the toolbar.</li></ul>
+<h3>Folders and tags</h3>
+<ul><li><strong>New folder:</strong> <kbd>⇧⌘N</kbd>. For a folder inside another, right-click it › New subfolder.</li><li><strong>Add to a folder:</strong> drag the item onto the folder, or right-click › Add to folder.</li><li><strong>Add a tag:</strong> select the item, <kbd>⇧⌘T</kbd>.</li><li><strong>Rename or remove:</strong> right-click the folder or tag in the sidebar. Removing a folder keeps its items in the library.</li></ul>
+<h3>New note</h3>
+<p><kbd>⌘N</kbd> opens an empty note. What you write is saved automatically.</p>
+<h3>Hang something again</h3>
+<p>Right-click the item › <strong>Hang back on the line</strong>. Items in the Trash have it too.</p>
+<h3>Delete and restore</h3>
+<ul><li><strong>Delete:</strong> select it, <kbd>S</kbd> or <kbd>⌘⌫</kbd>. It goes to the library's own Trash. <kbd>⌘Z</kbd> brings it back.</li><li><strong>Restore:</strong> in Trash, right-click › <strong>Restore</strong>.</li><li><strong>Delete for good:</strong> in Trash, right-click › <strong>Delete permanently…</strong>, or <strong>Empty Trash…</strong>. This cannot be undone. Original files in other folders are not deleted.</li></ul>
+<h3>Export</h3>
+<p>Select the items, press <kbd>⇧⌘E</kbd> and choose a folder.</p>
+<h2 id="capture">Capture</h2>
+<p>All commands are in the menu under <strong>Capture</strong>. The first time, macOS asks for the screen recording permission. A capture is copied to the clipboard, hung on the line and kept in the Library.</p>
+<div class="wide"><table><thead><tr><th>Command</th><th>How to use it</th></tr></thead><tbody><tr><td>Capture Area</td><td>Drag to draw the area. Resize it from its edges or move it from inside. <kbd>↩</kbd> or a double-click captures.</td></tr><tr><td>Capture Fullscreen</td><td>Captures the screen the pointer is on at once.</td></tr><tr><td>Capture Window</td><td>Point at a window; when it is tinted, click.</td></tr><tr><td>Scrolling Capture</td><td>Draw the area, press <kbd>↩</kbd>, scroll slowly down or up, then press <kbd>↩</kbd> again.</td></tr><tr><td>Self-Timer</td><td>Captures the full screen when the countdown ends. Choose it again while it counts to cancel.</td></tr><tr><td>Capture Text (OCR)</td><td>Draw the area, <kbd>↩</kbd>. The text in it is copied and hung.</td></tr><tr><td>Capture &amp; Translate</td><td>Draw the area, <kbd>↩</kbd>. A translation appears (macOS 15 or later).</td></tr><tr><td>Scan QR Code</td><td>Draw around the code, <kbd>↩</kbd>.</td></tr><tr><td>Record Screen</td><td>Draw the area, <kbd>↩</kbd>. Recording starts (macOS 15 or later).</td></tr></tbody></table></div>
+<p><kbd>Esc</kbd> cancels any capture.</p>
+<h3>Stop a recording</h3>
+<p>Press <strong>Stop Recording</strong> in the notice at the top of the screen, or give the Record Screen command again. The recording hangs on the line. If you quit Panalign while recording, what was recorded so far is saved.</p>
+<h3>Settings</h3>
+<ul><li><strong>Timer length:</strong> Settings › Capture › Self-timer: 3, 5 or 10 seconds.</li><li><strong>Capture open menus too:</strong> Menu › Automations › <strong>Freeze the screen while capturing</strong>. Things that close when the pointer leaves then stay in the picture.</li></ul>
+<h3>Where captures are</h3>
+<p>Menu › Open screenshots folder. To put a picture on the Desktop, right-click its card › Save to Desktop.</p>
+<h3>Screenshots macOS takes</h3>
+<p>To hang screenshots taken with keys like <kbd>⇧⌘4</kbd> too, choose the folder they are saved in under Settings › Permissions › Check… › <strong>Screenshot folder</strong>.</p>
+<h2 id="shelf">Drop Shelf</h2>
+<p>A drop shelf is a small tray that holds files while you carry them from one place to another.</p>
+<h3>Open one</h3>
+<ul><li><strong>By shaking:</strong> while dragging a file, quickly move the pointer left and right. A shelf opens under it; drop the file in.</li><li><strong>With the notch:</strong> on a MacBook with a notch, drop the file on the notch.</li><li><strong>From the menu:</strong> Drop shelves › New Drop Shelf or New Drop Shelf from Clipboard.</li><li><strong>From Finder:</strong> right-click a file › Services › Add to Drop Shelf.</li></ul>
+<p>An empty shelf opened from the menu closes by itself after a few seconds without use.</p>
+<h3>Drag things out</h3>
+<ul><li><strong>All of it:</strong> drag the stack to where you want it.</li><li><strong>One file:</strong> click the stack to open the list, select the file and drag it.</li><li><strong>Keep the file in the shelf too:</strong> hold <kbd>⌥</kbd> while dragging. To always keep them, turn on Settings › Drop shelves › Keep files in the shelf after dragging them out.</li><li><strong>Move instead of copy:</strong> hold <kbd>⌘</kbd> while dropping the file into the shelf. Dragging it out then moves the original.</li><li><strong>With the wheel:</strong> press <kbd>⇧</kbd> while dragging out of the shelf.</li></ul>
+<h3>The shelf's menu</h3>
+<p>Right-click the shelf or press its arrow button: Open, Copy, Rename, Export copies, Move to folder, Hang on the line, Show in Finder. With pictures in it you also get Copy Text, Resize, Convert and Compress. The result is a new file; the original does not change.</p>
+<h3>Share quickly</h3>
+<p>Drag a file onto the bolt on the shelf. AirDrop, Messages and Mail appear; drop it on one.</p>
+<h3>Take files out and close</h3>
+<ul><li><strong>Remove a file:</strong> select it in the list and press <kbd>⌫</kbd>. The file itself is not deleted.</li><li><strong>Close:</strong> press the × at the top left. Click it with <kbd>⌥</kbd> held and the shelf is not kept among the recent ones either.</li><li><strong>Open it again:</strong> Menu › Drop shelves › Reopen Last Drop Shelf, or choose one from the list.</li></ul>
+<h3>Move it and dock it</h3>
+<p>Drag the shelf by an empty spot. A double-click docks it to the screen edge. Settings › Drop shelves › <strong>Double-click the shelf</strong> changes this to "Tuck into the screen edge" or "Do nothing". Click the visible edge of a tucked shelf to bring it back.</p>
+<h3>Adjust or turn it off</h3>
+<ul><li><strong>Do not open when I shake:</strong> Settings › Drop shelves › Shake the pointer while dragging to open a drop shelf.</li><li><strong>Opens too rarely or too easily:</strong> Shake sensitivity.</li><li><strong>Not in a certain app:</strong> Ignored apps › Add App….</li><li><strong>Turn off the notch:</strong> Drop onto the notch.</li></ul>
+<h2 id="windows">Placing windows</h2>
+<p>Everything here needs the "Paste and text selection" permission.</p>
+<h3>The layout wheel</h3>
+<ol><li>Turn it on first: Menu › Automations › <strong>Layout Wheel: Press ⇧ While Dragging a Window</strong>. It starts turned off.</li><li>Start dragging a window by its title bar.</li><li>Press <kbd>⇧</kbd> while dragging. A wheel opens around the pointer.</li><li>Let go on the place you want: half, quarter, third, two thirds, center or full screen.</li></ol>
+<p>The middle of the wheel (<strong>Last Window State</strong>) puts the window back to its earlier size. <strong>Save</strong> above the wheel keeps the window's current size, and <strong>Saved</strong> puts another window in the same place. Let go outside the wheel and the window stays where you dropped it.</p>
+<h3>From the menu or with a shortcut</h3>
+<p>Choose one under Menu › <strong>Window Layouts</strong> and the front window goes there. Right-click a row to give it a shortcut.</p>
+<h3>Make your own layout</h3>
+<ol><li>Menu › Window Layouts › <strong>New Layout of Your Own…</strong></li><li>On the small screen, drag over the part the window should cover, then press <strong>Save</strong>.</li></ol>
+<p>You can have up to six. To change or delete one, right-click it under Settings › Wheel slices › Window wheel: <strong>Change the Place…</strong> or <strong>Delete</strong>.</p>
+<h3>Space between windows</h3>
+<p>Menu › Window Layouts › Gap Between Windows. It applies from the next window you place.</p>
+<h3>Thirds by dragging to the bottom edge</h3>
+<p>Turn on Menu › Automations › <strong>Drag a Window to the Bottom Edge for Thirds</strong>. Drag a window to the bottom edge of the screen: left, middle or right gives a third. Between two of them gives two thirds.</p>
+<h3>The window switcher</h3>
+<ul><li>Hold <kbd>⌥</kbd> and press <kbd>⇥</kbd>. Each press moves to the next window; let go of <kbd>⌥</kbd> to bring it to the front.</li><li><kbd>⇧⇥</kbd> or the arrow keys go back, and clicking works too. <kbd>Esc</kbd> cancels.</li><li><kbd>W</kbd> closes the selected window, <kbd>Q</kbd> quits its app.</li><li>Apps whose windows are all minimized or hidden are in the list as well.</li><li><strong>Its look:</strong> Settings › Appearance › Window switcher (Thumbnails, App icons, Titles) and Window switcher size.</li><li><strong>Its shortcut:</strong> right-click Switch Windows in the menu.</li></ul>
+<h2 id="files">The file wheel and Finder</h2>
+<h3>Open the tool wheel</h3>
+<ol><li>Start dragging one or more files in Finder.</li><li>Press <kbd>⇧</kbd> and the wheel opens.</li><li>Drop the files on a tool.</li></ol>
+<p>The wheel has three pages. While it is open, <kbd>⇧</kbd> shows Convert, <kbd>⌘</kbd> Tools and <kbd>⌃</kbd> Actions. Tools that do not fit the file are dimmed. Drop outside the wheel to cancel.</p>
+<div class="wide"><table><thead><tr><th>Page</th><th>Tools</th></tr></thead><tbody><tr><td>Convert</td><td>JPG, PNG, HEIC, TIFF, AVIF, BMP, GIF, ICNS, PDF. WEBP and DOCX once turned on in Settings</td></tr><tr><td>Tools</td><td>Compress, Half Size, Remove Metadata, Edit, Markup, Add Background, Remove Background, Trim Edges, Redact, Copy Text, ZIP. Collage for several pictures. For videos Shrink Video, Make GIF, Extract Audio</td></tr><tr><td>Actions</td><td>AirDrop, Copy, Copy To, Move, Copy Path, Terminal, Float</td></tr></tbody></table></div>
+<p>A converted file is saved as a new file next to the original. The first time, Panalign may ask for that folder; press <strong>Allow</strong> without changing the folder.</p>
+<ul><li><strong>Redact:</strong> hides faces and text. Press <strong>Find Text and Faces</strong>, or drag over what should be hidden.</li><li><strong>Float:</strong> keeps a picture above all windows. Close it from its title bar.</li></ul>
+<h3>Add or remove slices, or turn the wheel off</h3>
+<ul><li><strong>Slices:</strong> Settings › Wheel slices. Press <strong>Show</strong> for a page and turn off what you do not want. WEBP, DOCX, Read QR Code and the Drop Shelf slices start turned off; turn them on if you like.</li><li><strong>Turn the wheel off:</strong> Menu › Automations › Tool Wheel: Press ⇧ While Dragging Files.</li></ul>
+<h3>Links and text</h3>
+<p>Press <kbd>⇧</kbd> while dragging a link or selected text for choices like Translate, Search the Web, Copy Link and Hang on Line.</p>
+<h3>Cut and paste in Finder</h3>
+<p>Select files, cut them with <kbd>⌘X</kbd>, then press <kbd>⌘V</kbd> in the folder they should go to. The files are moved. It starts turned on; turn it off under Menu › Automations › Cut and Paste Files in Finder.</p>
+<h3>Commands in the right-click menu</h3>
+<p>Right-click a file in Finder › <strong>Services</strong>: Add to Drop Shelf, Copy File Contents, Are the Files Identical?, Size, Dimensions and Dates, Open in Terminal. Folders also have Copy Folder Tree, Flatten Folder and Combine Folders. With text selected you see Translate with Panalign and Hang on the Line.</p>
+<p>To hide or show them, use System Settings › Keyboard › Keyboard Shortcuts › Services.</p>
+<h2 id="pip">Picture in Picture</h2>
+<p>Keeps a video in a small window above your other windows.</p>
+<h3>Open it</h3>
+<ul><li><strong>A video playing in your browser:</strong> Menu › Picture in Picture › <strong>Picture in Picture for the Playing Video</strong>. The video in the browser pauses and goes on in the small window from the same second.</li><li><strong>A link on the line:</strong> right-click the link card › Open in Picture in Picture.</li><li><strong>With an empty window:</strong> if nothing is playing an empty window opens; drop a video link on it.</li></ul>
+<p>If you use it often, right-click the row in the menu and give it a shortcut.</p>
+<h3>Move, resize and close</h3>
+<ul><li><strong>Move:</strong> drag a web video by the strip at its top, others by the picture itself.</li><li><strong>Resize:</strong> drag the bottom right corner of a web video, or any edge of the others.</li><li><strong>Back to the browser:</strong> the button at the top right; the video goes on where it was.</li><li><strong>Close:</strong> the red button at the top left. Give the command again and the video opens at the second it stopped.</li><li><strong>Do not keep it on top:</strong> right-click the window and turn off Stay on Top.</li></ul>
+<p>Some sites with copy protection do not allow their videos to play in another window.</p>
+<h2 id="reminders">Reminders</h2>
+<h3>Set one</h3>
+<ol><li>Press the Panalign icon in the menu bar and <strong>pull it down</strong>. A string comes down with a time at its end. The further you pull, the longer the time.</li><li>Let go at the time you want.</li><li>Write what to remind you of and press <strong>Remind Me</strong>. You can also type the time here: <code>5</code> is five minutes, <code>1.30</code> one and a half minutes, <code>1.30.00</code> one and a half hours.</li></ol>
+<p>To cancel, move the icon back up before letting go, or press <kbd>Esc</kbd> in the window.</p>
+<h3>When the time comes</h3>
+<p>A window appears under the menu bar. <strong>Done</strong> closes it, <strong>Remind Again</strong> sets the same time once more. Click the note to change it. If the Mac was asleep, it is shown when the Mac wakes.</p>
+<h3>See the time left, delete, turn off</h3>
+<ul><li><strong>Time left:</strong> Menu › Reminders › Show Time Left Until the Reminder.</li><li><strong>Delete:</strong> Menu › Reminders › point at the reminder › Delete.</li><li><strong>Add to Apple's Reminders too:</strong> Settings › Reminders. With iCloud on, it also rings on your iPhone.</li><li><strong>Turn off pulling:</strong> Pull the Menu Bar Icon Down to Set a Reminder, in the same section.</li></ul>
+<h2 id="dictation">Dictation</h2>
+<p>You talk, and your words are written where the cursor is. It needs macOS 26 or later, or a Mac with Apple silicon.</p>
+<h3>Prepare it</h3>
+<ol><li>Under Settings › Dictation, right-click the shortcut row and set a shortcut. The <kbd>⌘</kbd> or <kbd>⌥</kbd> key on the right also works alone.</li><li>Choose <strong>Language you speak</strong>, or leave it on Automatic.</li><li>If you like, download Whisper Large (Apple silicon only): Turbo is about 1.6 GB, the full model 3.1 GB. Then choose it under <strong>Model to use</strong>. Otherwise Apple's own dictation is used on macOS 26 and later.</li></ol>
+<h3>Use it</h3>
+<ul><li>Hold the shortcut, talk, let go. Or press it once, talk, and press it again.</li><li>If your shortcut is a single key, hold it while you talk.</li><li>Red bars at the bottom of the screen show that it is listening. <kbd>Esc</kbd> cancels.</li></ul>
+<h3>Its settings</h3>
+<ul><li><strong>Translate what I say:</strong> writes it in the language you choose.</li><li><strong>Tidy up what I say with AI:</strong> takes out sounds like "um" and repeats (needs Apple Intelligence).</li><li><strong>Words to know:</strong> add names it gets wrong, separated by commas.</li><li><strong>Paste the text where you type:</strong> when off, the text only goes to the clipboard; paste it with <kbd>⌘V</kbd>.</li><li><strong>Delete a model:</strong> from the model's row in the same section.</li></ul>
+<h2 id="translate">Text selection and translation</h2>
+<h3>The bar over selected text</h3>
+<p>Select text with the mouse in any app and a bar with <strong>Cut, Copy, Paste, Translate</strong> appears over it. It needs a permission.</p>
+<ul><li><strong>Turn it off or on:</strong> Settings › Text selection, or right-click the bar › Show When Text Is Selected.</li><li><strong>Hide the keys on it:</strong> right-click the bar › Show Shortcuts.</li></ul>
+<h3>Translate</h3>
+<p>Select the text and press <strong>Translate</strong> on the bar, or <kbd>⌃⌥6</kbd>. The translation appears in a card (macOS 15 or later). The first time, macOS may want to download the language. For text in a picture, use Capture › Capture &amp; Translate.</p>
+<h2 id="sound">Volume Mixer and keyboard sounds</h2>
+<h3>Set each app's volume by itself</h3>
+<p>Menu › More Actions › <strong>Volume Mixer</strong> (macOS 14.2 or later).</p>
+<ul><li><strong>Quieter or louder:</strong> drag the app's slider. Above 100% makes it louder.</li><li><strong>Mute:</strong> press the speaker; press it again for sound.</li><li><strong>Back to normal:</strong> click the percentage.</li><li><strong>Play only that app on the Mac's own speakers:</strong> the laptop button.</li></ul>
+<p>An app shows in the list once it makes a sound. Your settings stay when you close the window.</p>
+<h3>Keyboard sounds</h3>
+<p>Turn them on under Settings › Keyboard sounds, choose a sound and set its volume. Nothing sounds while you type a password. For a quick on and off, use Menu › Automations › Keyboard Sounds.</p>
+<h2 id="automations">Automations</h2>
+<p>Menu › <strong>Automations</strong>. Click a row to turn it on; a check mark appears next to it. Click it again to turn it off. Cutting files in Finder, the tool wheel and the reminder string start turned on, the others off.</p>
+<div class="wide"><table><thead><tr><th>Automation</th><th>What it does</th></tr></thead><tbody><tr><td>Hold ⌘Q to Quit</td><td>A short press no longer quits an app; hold it for half a second</td></tr><tr><td>Red Button Quits the App After Its Last Window</td><td>Closing the last window quits the app too. Add apps you want left alone under Excluded Apps, just below it</td></tr><tr><td>Reverse the Mouse Wheel, Not the Trackpad</td><td>Only the mouse's scroll direction changes</td></tr><tr><td>Center Pointer After Wake or Unlock</td><td>The pointer goes to the middle of the main screen</td></tr><tr><td>Limit Volume to 50% After Wake</td><td>Louder sound comes down to 50%</td></tr><tr><td>Mute Microphone While Typing</td><td>The microphone comes back a second after the last key</td></tr><tr><td>Click the Front App in the Dock to Minimize Its Window</td><td>Click again to bring the window back</td></tr><tr><td>Hide Apps Unused for 30 Minutes</td><td>Click one in the Dock to bring it back</td></tr><tr><td>Clear Clipboard After 2 Minutes, Sleep or Lock</td><td>What you copied does not stay on the clipboard for long</td></tr><tr><td>Remove Tracking from Copied Links</td><td>Takes out parts like <code>utm_source</code></td></tr><tr><td>Move Downloads Older Than 30 Days to Trash</td><td>You can put them back from the Trash</td></tr><tr><td>Lowercase File Extensions in Downloads</td><td>Photo.JPG becomes Photo.jpg</td></tr><tr><td>Keep Playing Sound with the Lid Closed on Power</td><td>Only with the power adapter connected. On battery the Mac sleeps as usual</td></tr><tr><td>Keep Mac Awake</td><td>The Mac does not sleep; the display may still turn off</td></tr></tbody></table></div>
+<h3>Cleaning Mode and Cat Mode</h3>
+<ul><li><strong>Cleaning Mode:</strong> locks the keyboard and mouse so you can wipe them. To leave, press <kbd>⌘</kbd> <strong>5 times in a row</strong>.</li><li><strong>Cat Mode:</strong> locks only the keyboard. To leave, click <strong>Turn Off</strong> on the screen with the mouse, or choose Cat Mode in the menu again.</li></ul>
+<h2 id="more">More Actions</h2>
+<p>Menu › <strong>More Actions</strong>. These run once when you choose them.</p>
+<div class="wide"><table><thead><tr><th>Command</th><th>What it does</th></tr></thead><tbody><tr><td>Hide All Apps</td><td>Hides every window</td></tr><tr><td>Hide Desktop Icons / Show Desktop Icons</td><td>Your files are not deleted, only out of sight</td></tr><tr><td>Scan QR Code from Clipboard</td><td>Reads the code in a picture you copied</td></tr><tr><td>Empty Trash</td><td>Empties the Mac's Trash <strong>without asking</strong>; it cannot be undone</td></tr><tr><td>Quit All Apps</td><td>An app with unsaved work still asks</td></tr><tr><td>Quit All Apps Except Front</td><td>The app you are using stays open</td></tr><tr><td>Eject All Disks</td><td>Names a disk that is in use and leaves it</td></tr><tr><td>Center Pointer</td><td>Brings a lost pointer to the middle of the screen</td></tr><tr><td>Keyboard Light Down / Keyboard Light Up</td><td>One step each time</td></tr><tr><td>Tool Wheel for Finder Selection</td><td>Opens the wheel for the selected files without dragging</td></tr></tbody></table></div>
+<p>The menu shows only what macOS does not do itself. Other commands, such as print, copy file name or next sound output, are in the <kbd>⌘K</kbd> list.</p>
+<h2 id="settings">Settings, language and backup</h2>
+<h3>Open Settings</h3>
+<p>Menu › <strong>Settings…</strong>, or <kbd>⌘,</kbd> while Panalign's menu is open.</p>
+<h3>Change the language</h3>
+<p>Settings › Appearance › <strong>Language</strong>. Panalign restarts in the new language.</p>
+<h3>Turn off notices</h3>
+<p>Settings › <strong>Notices</strong>: Show the shortcut when it is pressed, and Show hints while dragging.</p>
+<h3>Turn off sounds</h3>
+<p>Settings › Sounds and startup › <strong>Sounds</strong>.</p>
+<h3>Back up settings or move them to another Mac</h3>
+<ol><li>Settings › Settings backup › <strong>Back up…</strong>. Your preferences and shortcuts are saved to a file.</li><li>To restore them, drag the file onto the Settings window and confirm. Panalign restarts.</li></ol>
+<p>The backup does not include the cards on your line or your library.</p>
+<h2 id="purchase">Trial, purchase and refunds</h2>
+<ul><li><strong>Trial:</strong> every feature works for 10 days. Nothing is charged by itself. The days left are shown under Settings › About.</li><li><strong>When it ends:</strong> Panalign stops until you buy it. What you saved stays where it is.</li><li><strong>Buy:</strong> Settings › About › <strong>Buy…</strong>. You pay once; there is no subscription.</li><li><strong>On another Mac or after reinstalling:</strong> open Panalign with the same Apple Account and press <strong>Restore Purchase</strong>.</li><li><strong>If it cannot reach the App Store:</strong> check your internet connection and press <strong>Try Again</strong>.</li><li><strong>Refunds:</strong> Apple handles them at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a></li></ul>
+<h2 id="trouble">Troubleshooting</h2>
+<h3>Pasting or placing a window does nothing</h3>
+<ol><li>Under Settings › Permissions › Check…, "Paste and text selection" should say <strong>Allowed</strong>.</li><li>If it does but nothing happens, turn Panalign off and on again in the system's list.</li><li>Press <strong>Restart</strong> at the top right of the Settings window.</li></ol>
+<h3>What I copy does not hang</h3>
+<ul><li>Is Settings › Clothesline › Keep what I copy on?</li><li>It may be a card number, an IBAN or something from a password app. These are left out on purpose.</li><li>The line may be showing one kind only. Press <strong>All</strong> above it.</li></ul>
+<h3>The line does not come down</h3>
+<p>Is Settings › Clothesline › Clothesline visible on? If not, only its shortcut brings it down. If you clicked in the menu bar, move the pointer away and back again.</p>
+<h3>The wheel does not open</h3>
+<ul><li><strong>Tool Wheel</strong> must be on under Automations for files, <strong>Layout Wheel</strong> for windows.</li><li>Press <kbd>⇧</kbd> <strong>after</strong> you start dragging. Held before that, it counts as selecting.</li><li>If you turned every slice off, no wheel opens. Turn one on under Settings › Wheel slices.</li></ul>
+<h3>A capture does not start, or shows only the wallpaper</h3>
+<p>Allow Panalign under System Settings › Privacy &amp; Security › Screen &amp; System Audio Recording, then restart Panalign.</p>
+<h3>A photo I copied on my iPhone does not arrive</h3>
+<p>Settings › Permissions › Check… › Photos copied on your iPhone › Allow…. Press <strong>Allow</strong> in the window that opens without changing the folder. Both devices need the same Apple Account, with Wi-Fi and Bluetooth on.</p>
+<h3>A shortcut does not work</h3>
+<p>Check that the shortcut is shown next to the command in the menu. If not, right-click the command and set it. If it is there but does nothing, another app may use the same keys; try others.</p>
+<h3>Sound stops when I close the lid</h3>
+<p>This works only with the power adapter connected and its automation turned on. If a battery app puts the Mac to sleep when the lid closes, turn off that app's sleep setting.</p>
+<h3>An app is missing from the Volume Mixer</h3>
+<p>Play a sound in it and it appears. If changing the volume does nothing, allow Screen &amp; System Audio Recording and open Panalign again.</p>
+<h3>I cannot see the icon in the menu bar</h3>
+<p>The menu bar may be full; quit a few apps. Opening Panalign again from Applications shows its Settings window.</p>
+<h2 id="contact">Write to us</h2>
+<p>If you did not find your answer here, write to <a href="mailto:ayakbal@me.com">ayakbal@me.com</a>. Tell us what you did, in which app, what you saw and your Panalign version (Settings › About), and we can help faster.</p></div>
 </main><footer>© 2026 Panalign</footer></body></html>
